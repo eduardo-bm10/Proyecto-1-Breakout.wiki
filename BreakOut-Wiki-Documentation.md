@@ -32,3 +32,4 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 
 1. El builder CMake no incluye a la biblioteca de interfaz grafica SFML
 2. Al ejecutar el codigo, hay muchos errores por referencias sin definir (?)
+3. La bola se mueve solo cuando el mouse se mueve
