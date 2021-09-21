@@ -15,7 +15,7 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 
 ***
 ### _Diagrama de clases_:
-
+![JAJA](https://lucid.app/lucidchart/invitations/accept/inv_f3109fc1-bbcf-4022-9daa-2e9e6b483f46?viewport_loc=-2107%2C-84%2C4152%2C1880%2C0_0)
 
 ***
 
